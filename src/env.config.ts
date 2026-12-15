@@ -2,14 +2,14 @@ import dotenv from "dotenv";
 
 dotenv.config({ quiet: true });
 
-const getMandatoryEnvVar = (varName: string) => {
+const getOptionalBooleanEnvVar = (varName: string, defaultValue: boolean) => {
   const value = process.env[varName];
 
-  if (!value) {
-    throw new Error(`Environment variable ${varName} is required but not set.`);
+  if (value === undefined) {
+    return defaultValue;
   }
 
-  return value;
+  return castToBoolean(value);
 };
 
 const castToBoolean = (value: string): boolean => {
@@ -18,5 +18,5 @@ const castToBoolean = (value: string): boolean => {
 };
 
 export const envConfig = {
-  HEADLESS: castToBoolean(getMandatoryEnvVar("HEADLESS")),
+  HEADLESS: getOptionalBooleanEnvVar("HEADLESS", true),
 };
