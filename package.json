@@ -10,7 +10,9 @@
     "lint:typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
     "lint:eslint": "eslint . --ext .ts",
     "lint:prettier": "prettier --check .",
-    "lint": "npm run lint:typecheck && npm run lint:eslint && npm run lint:prettier"
+    "lint": "npm run lint:typecheck && npm run lint:eslint && npm run lint:prettier",
+    "postinstall": "playwright install chromium",
+    "test": "playwright test"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

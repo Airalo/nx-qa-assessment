@@ -17,12 +17,6 @@ Install dependencies with `npm`:
 npm install
 ```
 
-Then install Playwright browsers if needed:
-
-```bash
-npx playwright install
-```
-
 ## Contents
 
 ### Type-check & Lint
