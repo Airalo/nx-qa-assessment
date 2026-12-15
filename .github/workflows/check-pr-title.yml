@@ -1,0 +1,19 @@
+name: Check PR title
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - edited
+      - synchronize
+      - labeled
+      - unlabeled
+  merge_group:
+
+jobs:
+  check-pr-title:
+    uses: airalo/plx-workflows/.github/workflows/shared-check-pr-title.yml@v1
+    secrets: inherit
+    with:
+      require_jira_ticket: false
