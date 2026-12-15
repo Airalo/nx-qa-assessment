@@ -4,7 +4,14 @@ Boilerplate for the NX QA Assessment.
 
 ## Quick Start
 
-Use Node.js 26 (preferably via `nvm`) and npm. From the repository root, run:
+Use Node.js 26 and npm. If you have `nvm` installed, run these commands from the repository root to install and activate the Node.js version specified in [`.nvmrc`](./.nvmrc):
+
+```bash
+nvm install
+nvm use
+```
+
+With Node.js 26 active, run the following from the repository root:
 
 ```bash
 npm install
