@@ -1,9 +1,0 @@
-# Changes here will be overwritten by Copier
-_src_path: base-template
-division: NX
-git_repository: nx-qa-assessment
-package_type: node
-project_name: qa-assessment
-project_slug: qa-assessment
-service: nx-qa-assessment
-team: delta
