@@ -1,1 +1,7 @@
-.claude/settings.local.json
+node_modules
+playwright-report
+test-results
+tsconfig.tsbuildinfo
+.env
+.idea
+.playwright-mcp

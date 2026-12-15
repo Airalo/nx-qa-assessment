@@ -1,0 +1,33 @@
+{
+  "name": "nx-qa-assessment",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "lint:typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
+    "lint:eslint": "eslint . --ext .ts",
+    "lint:prettier": "prettier --check .",
+    "lint": "npm run lint:typecheck && npm run lint:eslint && npm run lint:prettier",
+    "postinstall": "playwright install chromium",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.0.0",
+    "@typescript/native": "npm:typescript@7.1.1-rc",
+    "eslint": "^10.4.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-perfectionist": "^5.9.1",
+    "globals": "^17.6.0",
+    "prettier": "3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "dependencies": {
+    "@playwright/test": "1.65.2",
+    "dotenv": "^18.0.0"
+  }
+}
